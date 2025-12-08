@@ -1,0 +1,86 @@
+/* You can add global styles to this file, and also import other style files */
+/* src/styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Paleta de Cores */
+  --primary: #2563eb;       /* Azul Principal */
+  --primary-hover: #1d4ed8;
+  --bg-color: #f3f4f6;      /* Cinza de Fundo */
+  --surface: #ffffff;       /* Branco das caixas */
+  --text-main: #1f2937;     /* Texto Escuro */
+  --text-sec: #6b7280;      /* Texto Cinza */
+  --border: #e5e7eb;
+  
+  --success: #16a34a;       /* Verde Receita */
+  --danger: #dc2626;        /* Vermelho Despesa */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* --- Menu de Navegação Global --- */
+.navbar {
+  background-color: var(--surface);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text-sec);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar a:hover, .navbar a.active-link {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* --- Botões Padrão --- */
+button {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+}
+
+button:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+/* --- Inputs Padrão --- */
+input, select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: #f9fafb;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
