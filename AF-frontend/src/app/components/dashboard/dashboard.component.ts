@@ -30,7 +30,7 @@ import { Transacao } from '../../models/transacao.model';
               <small>{{ t.categoria }} | {{ t.data | date:'dd/MM/yyyy' }}</small>
             </div>
             <div class="valor" [class.receita]="t.tipo === 'Receita'" [class.despesa]="t.tipo === 'Despesa'">
-              {{ t.valor | currency:'EUR' }}
+              {{ t.valor | currency:'R$' }}
             </div>
             <button (click)="remover(t._id!)">🗑️</button>
           </div>
@@ -42,7 +42,7 @@ import { Transacao } from '../../models/transacao.model';
   .container { max-width: 800px; margin: 0 auto; padding: 0 1rem 2rem; }
   
   .saldo-card { 
-    background: linear-gradient(135deg, var(--primary), #4f46e5); 
+    background: linear-gradient(135deg, var(--primary), #46e5a3ff); 
     color: white; 
     padding: 2.5rem; 
     border-radius: 1rem; 
